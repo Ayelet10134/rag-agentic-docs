@@ -48,7 +48,7 @@ pip install -r requirements.txt
 COHERE_API_KEY=...
 PINECONE_API_KEY=...
 ```
-ומעדכנים את המשתנה `TODO_APP` ב־`prepare.py` וב־`extract.py`, כך שיצביע על תיקיית הפרויקט שלכם.
+קובצי ה-md של פרויקט הדמה (Claude Code ו-Copilot) נמצאים בתיקייה `todo-app-docs`, וקובצי Kiro בתיקייה `kiro-steering`.
 
 ## הרצה
 ```bash
