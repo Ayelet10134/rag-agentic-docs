@@ -1,0 +1,689 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-02T22:37:00",
+  "items": {
+    "decisions": [
+      {
+        "id": "dec-001",
+        "title": "AI Model Choice",
+        "summary": "AWS Bedrock models (Nova Pro, Claude Sonnet 3.7/4) were chosen for AI integration in item generation, crafting logic, item appraisal, and image generation.",
+        "tags": [
+          "ai",
+          "aws",
+          "game-mechanics"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "product.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-002",
+        "title": "Multiplayer Architecture",
+        "summary": "WebSocket-based client-server architecture was selected for real-time multiplayer functionality.",
+        "tags": [
+          "multiplayer",
+          "architecture"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "product.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-003",
+        "title": "Frontend Architecture",
+        "summary": "Use a system-based architecture where independent systems communicate via events",
+        "tags": [
+          "frontend",
+          "architecture"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-004",
+        "title": "Message Naming Convention",
+        "summary": "WebSocket messages follow consistent kebab-case naming patterns",
+        "tags": [
+          "communication",
+          "conventions"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-005",
+        "title": "Testing Frameworks",
+        "summary": "Use Bun test framework for server tests and Vitest with Vue Test Utils for client tests",
+        "tags": [
+          "testing"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-006",
+        "title": "File Naming Conventions",
+        "summary": "Use kebab-case for file names, camelCase for variables/functions, and PascalCase for Vue components and interfaces",
+        "tags": [
+          "conventions",
+          "coding"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-007",
+        "title": "Infrastructure as Code",
+        "summary": "Each service has its own iac/ directory for CloudFormation templates, deployment scripts, and environment configurations",
+        "tags": [
+          "infrastructure",
+          "deployment"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-008",
+        "title": "JavaScript Runtime",
+        "summary": "Bun was chosen as the primary JavaScript runtime for both client and server development.",
+        "tags": [
+          "runtime"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-009",
+        "title": "Frontend Framework",
+        "summary": "Vue.js 3 with Composition API was selected for component-based UI development.",
+        "tags": [
+          "frontend",
+          "ui"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-010",
+        "title": "State Management",
+        "summary": "Pinia was chosen for state management in the frontend.",
+        "tags": [
+          "frontend",
+          "state"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-011",
+        "title": "Backend WebSocket Server",
+        "summary": "Bun WebSocket Server was selected for real-time bidirectional communication.",
+        "tags": [
+          "backend",
+          "communication"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-012",
+        "title": "AI Model Integration",
+        "summary": "Amazon Bedrock was chosen for AI model integration with specific models like Nova Pro and Claude Sonnet.",
+        "tags": [
+          "ai",
+          "backend"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-013",
+        "title": "Database for Game State",
+        "summary": "DynamoDB was selected for game state and inventory persistence.",
+        "tags": [
+          "database",
+          "backend"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-014",
+        "title": "Authentication Service",
+        "summary": "Amazon Cognito was chosen for user authentication and authorization.",
+        "tags": [
+          "auth",
+          "backend"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-015",
+        "title": "Asset Storage",
+        "summary": "S3 + CloudFront was selected for asset storage and content delivery.",
+        "tags": [
+          "storage",
+          "backend"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-016",
+        "title": "Vector Database",
+        "summary": "MemoryDB was chosen for vector database needs, specifically for image matching.",
+        "tags": [
+          "database",
+          "backend"
+        ],
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "dec-017",
+        "title": "Backend Framework",
+        "summary": "Use Python Flask for the backend.",
+        "tags": [
+          "backend"
+        ],
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-018",
+        "title": "Database Choice",
+        "summary": "Use SQLite as the database.",
+        "tags": [
+          "db"
+        ],
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-019",
+        "title": "UI Direction",
+        "summary": "The user interface must be right-to-left (RTL).",
+        "tags": [
+          "ui"
+        ],
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-020",
+        "title": "Supported Languages",
+        "summary": "Support Hebrew and English, with Hebrew as the default.",
+        "tags": [
+          "i18n"
+        ],
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-021",
+        "title": "Primary UI Color",
+        "summary": "The primary UI color is blue (#1E64C8).",
+        "tags": [
+          "ui"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-022",
+        "title": "UI Font",
+        "summary": "The UI font is Rubik.",
+        "tags": [
+          "ui"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-023",
+        "title": "Corner Radius",
+        "summary": "Buttons and other rounded controls use an 8px corner radius.",
+        "tags": [
+          "ui"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-024",
+        "title": "Language Support",
+        "summary": "Hebrew and English are supported; Hebrew is the default.",
+        "tags": [
+          "i18n"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-025",
+        "title": "Language Switcher Placement",
+        "summary": "The language switcher is placed at the top of the page.",
+        "tags": [
+          "ui",
+          "i18n"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-026",
+        "title": "Language Storage",
+        "summary": "The selected language is stored in the session.",
+        "tags": [
+          "i18n"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-027",
+        "title": "Text Direction",
+        "summary": "Hebrew uses RTL and English uses LTR.",
+        "tags": [
+          "i18n"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-028",
+        "title": "Server Rendering",
+        "summary": "The application remains server-rendered with Flask and Jinja2.",
+        "tags": [
+          "server"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "dec-029",
+        "title": "Task Data Store",
+        "summary": "SQLite remains the task data store.",
+        "tags": [
+          "db"
+        ],
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "rule-001",
+        "rule": "Use kebab-case for file names, component names, and message types",
+        "scope": "file naming",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-002",
+        "rule": "Use camelCase for JavaScript/TypeScript variables and functions",
+        "scope": "coding conventions",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-003",
+        "rule": "Use PascalCase for Vue components and TypeScript interfaces",
+        "scope": "coding conventions",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-004",
+        "rule": "Prefer TypeScript (.ts) over JavaScript (.js) except for legacy word lists",
+        "scope": "file extensions",
+        "source": {
+          "tool": "kiro",
+          "file": "structure.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-005",
+        "rule": "Use TypeScript throughout the codebase for type safety.",
+        "scope": "codebase",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-006",
+        "rule": "Use ESLint with Vue and TypeScript configurations for linting.",
+        "scope": "code quality",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-007",
+        "rule": "Use Prettier for code formatting.",
+        "scope": "code quality",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-008",
+        "rule": "Enable strict type checking in TypeScript.",
+        "scope": "code quality",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-009",
+        "rule": "Use Vitest for unit testing with coverage reporting.",
+        "scope": "testing",
+        "source": {
+          "tool": "kiro",
+          "file": "tech.md",
+          "observed_at": "2026-07-15"
+        }
+      },
+      {
+        "id": "rule-010",
+        "rule": "Keep the technology stack minimal: Flask, SQLite, plain HTML/CSS. Avoid adding new dependencies without justification.",
+        "scope": "tech stack",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-011",
+        "rule": "Always use parameterized SQL queries with `?` placeholders. Never construct SQL queries using string formatting.",
+        "scope": "db",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-012",
+        "rule": "All user-facing text must go through `i18n.py` using `t('key')` in templates. Ensure every key exists in both Hebrew and English.",
+        "scope": "i18n",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-013",
+        "rule": "Use CSS logical properties (`margin-inline-start`, `padding-inline`, `text-align: start`) for RTL layout instead of `left`/`right`.",
+        "scope": "ui",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-014",
+        "rule": "Render user-entered text (e.g., task titles) with `dir=\"auto\"` to handle mixed Hebrew/English correctly.",
+        "scope": "ui",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-015",
+        "rule": "State-changing actions must use POST requests, except for language switching which uses GET and only modifies the session.",
+        "scope": "api",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-016",
+        "rule": "Add or update tests in `tests/` for any behavioral change and run `pytest` before completing the change.",
+        "scope": "testing",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-017",
+        "rule": "Write code, comments, and documentation in English; UI strings must be in Hebrew and English.",
+        "scope": "general",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-018",
+        "rule": "Keep the interface compact and readable.",
+        "scope": "ui",
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-019",
+        "rule": "Use the primary blue for primary actions and the active language option.",
+        "scope": "ui",
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-020",
+        "rule": "Apply 8px rounded corners to buttons and language controls.",
+        "scope": "ui",
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-021",
+        "rule": "Use the Rubik font for the application UI.",
+        "scope": "ui",
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-022",
+        "rule": "Preserve text direction support: root direction must change by language, and user-entered task text must use dir=\"auto\".",
+        "scope": "i18n",
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-023",
+        "rule": "Keep all user-facing text in i18n.py and require matching Hebrew and English keys.",
+        "scope": "i18n",
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "rule-024",
+        "rule": "Use POST for state-changing task actions.",
+        "scope": "api",
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      }
+    ],
+    "warnings": [
+      {
+        "id": "warn-001",
+        "message": "Do not modify authentication logic without adding corresponding tests. Ensure all auth-related tests pass.",
+        "area": "auth",
+        "severity": "high",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "warn-002",
+        "message": "Do not commit the SQLite database file or the `instance/` folder.",
+        "area": "db",
+        "severity": "medium",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "warn-003",
+        "message": "Set the `SECRET_KEY` environment variable in any non-local environment; the default is insecure.",
+        "area": "security",
+        "severity": "high",
+        "source": {
+          "tool": "claude_code",
+          "file": "CLAUDE.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "id": "warn-004",
+        "message": "Never remove the dir attribute from the <html> tag.",
+        "area": "ui",
+        "severity": "high",
+        "source": {
+          "tool": "copilot",
+          "file": "copilot-instructions.md",
+          "observed_at": "2026-12-02"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+llama-index
+llama-index-embeddings-cohere
+llama-index-llms-cohere
+llama-index-vector-stores-pinecone
+llama-index-utils-workflow
+pinecone
+python-dotenv
+gradio
